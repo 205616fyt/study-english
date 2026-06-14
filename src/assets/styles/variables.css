@@ -1,0 +1,54 @@
+:root {
+  /* Morandi Light Theme */
+  --primary: #7B9EAD;
+  --primary-light: #A3C1CD;
+  --primary-lighter: #D4E4EA;
+  --primary-dark: #5A8494;
+  --bg: #F7F5F2;
+  --bg-card: #FFFFFF;
+  --bg-secondary: #EFECE8;
+  --bg-tertiary: #E8E4DF;
+  --text-primary: #2D3436;
+  --text-secondary: #636E72;
+  --text-tertiary: #95A5A6;
+  --text-white: #FFFFFF;
+  --border: #E0DCD7;
+  --accent-green: #8FB9A8;
+  --accent-orange: #D4A574;
+  --accent-purple: #9B8EC4;
+  --accent-pink: #C49B9B;
+  --accent-yellow: #D4C5A0;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dark"] {
+  --primary: #6B8E9D;
+  --primary-light: #5A7E8D;
+  --primary-lighter: #3A5E6D;
+  --primary-dark: #8BAEBD;
+  --bg: #1A1D21;
+  --bg-card: #252830;
+  --bg-secondary: #2A2D35;
+  --bg-tertiary: #33363E;
+  --text-primary: #E8E6E3;
+  --text-secondary: #A0A4A8;
+  --text-tertiary: #6B7280;
+  --text-white: #FFFFFF;
+  --border: #3A3D45;
+  --accent-green: #7DA898;
+  --accent-orange: #C49564;
+  --accent-purple: #8B7EB4;
+  --accent-pink: #B48B8B;
+  --accent-yellow: #C4B590;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
